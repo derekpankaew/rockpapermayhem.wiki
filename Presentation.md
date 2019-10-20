@@ -4,9 +4,9 @@ Hi Everyone,
 
 We've got something very exciting for you today! 
 
-1) Raise your hands if you like playing video games.
+1) Raise your hands if you've played Rock Paper Scissors.
 2) Raise your hands if you've ever played Twister.
-3) Raise your hands if you've played Rock Paper Scissors.
+3) Raise your hands if you like playing video games.
 
 Awesome. So what we've built is like if Twister, Rock Paper Scissors, and a video game had a baby. Yes, it's a three way baby, don't ask me how that works.
 
