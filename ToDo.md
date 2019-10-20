@@ -1,5 +1,7 @@
   * random countdown display; but really 3 secs countdown all the time. Example sequence, 9, 6, 2 or 9, 2, 6
   * Icons (rocks..)
+  * mono space font for keys (1 versus l, versus i)
+      * use something icon-like for keys? square box?
   * determine scoring, ideas:
       * 10 (or 1) point per "win"
       * modifier for being the fastest - closest to "go" (TODO detect if someone is camping on the key(s))
