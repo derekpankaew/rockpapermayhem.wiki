@@ -18,4 +18,7 @@
 
  * design :-p
  * multiple rounds
- * rounds display
+     * rounds display
+     * score display
+     * winner dialog - dismiss button (from keyboard) or timer
+
