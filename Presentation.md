@@ -10,7 +10,7 @@ We've got something very exciting for you today!
 
 Awesome. So what we've built is like if Twister, Rock Paper Scissors, and a video game had a baby. Yes, it's a three way baby, don't ask me how that works.
 
-# Introducing Rock Paper Mayhem
+# Game Description
 
 I'll start by explaining the rules, then we'll do a demo a game, then you can play this with your neighbors. Just don't have any accidental babies.
 
