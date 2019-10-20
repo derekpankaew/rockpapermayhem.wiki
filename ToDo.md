@@ -1,4 +1,6 @@
   * random countdown display; but really 3 secs countdown all the time. Example sequence, 9, 6, 2 or 9, 2, 6
+  * controls
+      * gamepad support?
   * Icons (rocks..)
   * mono space font for keys (1 versus l, versus i)
       * use something icon-like for keys? square box?
