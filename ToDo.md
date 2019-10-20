@@ -12,6 +12,7 @@
       * fastest gets 5 points, winner gets 10
           * penalty if delay after GO is greater than some threshold (0.33 secs?) to prevent waiting to see other player
   * Display rules
+  * Draw counter?
 
 
 ## In-Progress
